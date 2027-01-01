@@ -6,7 +6,8 @@
  "address": "https://printermuseum.github.io/printrbot-models/",
  "source": "https://github.com/printermuseum/printrbot-models",
  "museum": "https://printermuseum.xyz/printrbot/",
- "card": "models/printrbot-play/card.jpg"
+ "card": "card.jpg",
+ "card_models": ["printrbot-play", "simple-metal", "metal-plus", "printrbot-simple", "printrbot-plus", "printrbot-go-large"]
 },
 "simulations": [
 {"sim": "printrbot-go-large-3-colours", "title": "Three-colour 3DBenchy on a Printrbot Go Large", "printer": "Printrbot Go Large", "firmware": "Marlin 2.1.3, built for this museum", "board": "its Printrboard and Extrudrboard", "length": "1 h 52 min print with three nozzles", "card_at": 5700, "covers": true, "by": "Creative Tools and NTI Group"},
