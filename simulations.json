@@ -1,0 +1,33 @@
+{
+"site": {
+ "title": "Printrbot",
+ "back": "All Printrbots",
+ "about": "Printrbot's wooden and metal 3D printers of 2013 to 2016 in their own CAD. Move them by hand, watch them print with their real firmware, or build one step by step.",
+ "address": "https://printermuseum.github.io/printrbot-models/",
+ "source": "https://github.com/printermuseum/printrbot-models",
+ "museum": "https://printermuseum.xyz/printrbot/",
+ "card": "models/printrbot-play/card.jpg"
+},
+"simulations": [
+{"sim": "printrbot-go-large-3-colours", "title": "Three-colour 3DBenchy on a Printrbot Go Large", "printer": "Printrbot Go Large", "firmware": "Marlin 2.1.3, built for this museum", "board": "its Printrboard and Extrudrboard", "length": "1 h 52 min print with three nozzles", "card_at": 5700, "covers": true, "by": "Creative Tools and NTI Group"},
+{"sim": "printrbot-lc-benchy", "title": "3DBenchy on a Printrbot LC", "printer": "Printrbot LC", "firmware": "Printrbot's own firmware", "board": "its Printrboard", "length": "1 h 09 min print of 3DBenchy", "covers": true, "by": "Creative Tools and NTI Group"},
+{"sim": "simple-metal-benchy", "covers": true, "title": "3DBenchy on a Printrbot Simple Metal", "printer": "Printrbot Simple Metal", "firmware": "Printrbot's own firmware", "board": "its Printrboard", "length": "1 h 05 min print of 3DBenchy", "by": "Creative Tools and NTI Group"},
+{"sim": "printrbot-play-benchy-stock", "title": "3DBenchy on a Printrbot Play", "printer": "Printrbot Play", "firmware": "Printrbot's own firmware", "board": "its Printrboard", "length": "1 h 32 min print", "by": "raykholo"},
+{"sim": "printrbot-play-benchy", "title": "The same boat, faster with Klipper", "card": "3DBenchy on a Printrbot Play, fast with Klipper", "printer": "Printrbot Play", "firmware": "Klipper", "board": "SKR Mini E3 V2", "length": "57 min print", "card_at": 2450, "by": "raykholo"}
+],
+"models": [
+{"model": "printrbot-go-large", "title": "Printrbot Go Large", "about": "Move the bed, the three heads and the bridge by hand", "covers": true},
+{"model": "printrbot-lc", "title": "Printrbot LC", "about": "Slide the bed and move the head by hand", "covers": true},
+{"model": "simple-metal", "covers": true, "title": "Printrbot Simple Metal", "about": "Slide the bed and move the arm by hand"},
+{"model": "printrbot-play", "title": "Printrbot Play", "about": "Move X, Y and Z by hand"},
+{"model": "printrbot-simple", "title": "Printrbot Simple", "about": "Printrbot's small wooden printer with string drive, 2013, move X, Y and Z by hand", "covers": true},
+{"model": "printrbot-plus", "title": "Printrbot Plus 1306", "about": "Printrbot's big wooden printer of 2013, move X, Y and Z by hand", "covers": true}
+],
+"guides": [
+{"build": "simple-metal", "title": "Build the Printrbot Simple Metal", "about": "Printrbot's metal printer of 2014 in 111 steps, each with its parts", "card": "Put a Printrbot Simple Metal together step by step: 111 steps in 3D, each with the parts you need."},
+{"build": "printrbot-lc", "title": "Build the Printrbot LC 1308", "about": "Printrbot's wooden printer of 2013 in 140 steps, each with its parts", "card": "Put a wooden Printrbot LC together step by step: 140 steps in 3D, each with the parts you need."},
+{"build": "printrbot-play", "title": "Build the Printrbot Play", "about": "Printrbot's small metal printer, the kit of 2016 in 110 steps, each with its parts", "card": "Put a Printrbot Play together step by step: 110 steps in 3D, each with the parts you need."},
+{"build": "printrbot-simple", "title": "Build the Printrbot Simple", "about": "Printrbot's small wooden printer with string drive, 2013 in 63 steps, each with its parts", "card": "Put a Printrbot Simple by Printrbot together step by step: 63 steps in 3D, each with the parts you need."},
+{"build": "printrbot-plus", "title": "Build the Printrbot Plus 1306", "about": "Printrbot's big wooden printer of 2013 in 104 steps, each with its parts", "card": "Put a Printrbot Plus 1306 by Printrbot together step by step: 104 steps in 3D, each with the parts you need."}
+]
+}

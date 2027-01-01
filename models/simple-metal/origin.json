@@ -1,0 +1,48 @@
+{
+ "kind": "recreation",
+ "title": "Recreation of the Printrbot Simple Metal by Printrbot",
+ "name": "Printrbot Simple Metal",
+ "maker": "Printrbot",
+ "source": "Printrbot, Simple Metal STEP",
+ "check": {
+  "on": "2026-12-28",
+  "model_sha256": "81131b68c406284aa48c00e36fed3b2cdbc4b55aac02573388ca742bc4492852",
+  "source_sha256": "b93c7293e1a4cb6adee428dbdfd198c4b457bcc6bd024a1929d303b4f88e30de",
+  "design_sha256": "17135086c9b78e86471d3e4f73f4cce65906e1895fa58888930d4dc3ce4f94a4",
+  "parts_compared_with_design": 73,
+  "unchanged_parts": 122,
+  "bought_parts_replaced": 121,
+  "differences": [
+   {
+    "part": "S-M2-1ZI",
+    "what": "One insert remains at this duplicated X switch seat.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "S-M2-1ZI",
+    "what": "One insert remains at the second duplicated X switch seat.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Machined Extruder V3",
+    "what": "The machine is shown unloaded. The sample filament is omitted.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Machined Extruder V3 (2)",
+    "what": "A toothed hob and collar replace the smooth feed wheel.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Component75",
+    "what": "The right bar end occurs twice in the import. One remains.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Component75",
+    "what": "The left bar end occurs twice in the import. One remains.",
+    "evidence": "maker-file"
+   }
+  ]
+ }
+}

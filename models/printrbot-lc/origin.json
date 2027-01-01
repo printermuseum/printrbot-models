@@ -1,0 +1,218 @@
+{
+ "kind": "recreation",
+ "title": "Recreation of the Printrbot LC 1308 by Printrbot",
+ "name": "Printrbot LC 1308",
+ "maker": "Printrbot",
+ "source": "",
+ "check": {
+  "on": "2026-12-28",
+  "model_sha256": "59f21b7675efb558bc9a6c0741bb2c844b859aaa2bebffaad2ddb96e4175b5a4",
+  "source_sha256": "262821242c40aabd66110ab60713e92683161ac77f8cc1c4974221514e549c78",
+  "design_sha256": "096469a04d18b4a33b2a1333b8a35c92326bd001343290c656f94f43df66ce2a",
+  "parts_compared_with_design": 137,
+  "unchanged_parts": 132,
+  "bought_parts_replaced": 52,
+  "differences": [
+   {
+    "part": "Panel R2",
+    "what": "Oval opening the first import left out",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Panel R2",
+    "what": "Oval opening the first import left out",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Panel R3",
+    "what": "Oval opening the first import left out",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Panel R3",
+    "what": "Oval opening the first import left out",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Panel E10",
+    "what": "Restore omitted spring slot",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Panel E10",
+    "what": "Restore omitted spring slot",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Panel L50",
+    "what": "Wider cut the first import left out",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Panel E14",
+    "what": "Wooden bushing left out",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "Panel E15",
+    "what": "Wooden bushing left out",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "Z way 1",
+    "what": "10 inch smooth rod from the parts list instead of 280 mm",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "X way 1",
+    "what": "10 inch smooth rod from the parts list",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "Y block 1 casting",
+    "what": "The two screws go right through the block",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Y block 1 casting",
+    "what": "The two screws go right through the block",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Z way 2",
+    "what": "10 inch smooth rod from the parts list instead of 280 mm",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "X way 2",
+    "what": "10 inch smooth rod from the parts list",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "Y block 2 casting",
+    "what": "The two screws go right through the block",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Y block 2 casting",
+    "what": "The two screws go right through the block",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Extrusion motor shaft",
+    "what": "Select the 41 mm shaft option",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "X pulley",
+    "what": "Ten-tooth XL wheel instead of the GT2 wheel in the first import",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "X pulley inner",
+    "what": "Ten-tooth XL wheel instead of the GT2 wheel in the first import",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "X pulley outer",
+    "what": "Ten-tooth XL wheel instead of the GT2 wheel in the first import",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "X pulley hub",
+    "what": "Ten-tooth XL wheel instead of the GT2 wheel in the first import",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "Y pulley",
+    "what": "Ten-tooth XL wheel instead of the GT2 wheel in the first import",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "Y pulley inner",
+    "what": "Ten-tooth XL wheel instead of the GT2 wheel in the first import",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "Y pulley outer",
+    "what": "Ten-tooth XL wheel instead of the GT2 wheel in the first import",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "Y pulley hub",
+    "what": "Ten-tooth XL wheel instead of the GT2 wheel in the first import",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "X idler 1",
+    "what": "One idler of 608 with Delrin ring instead of small bearings",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "X1 shield 0",
+    "what": "One idler of 608 with Delrin ring instead of small bearings",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "X1 shield 1",
+    "what": "One idler of 608 with Delrin ring instead of small bearings",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "X idler 1",
+    "what": "One idler of 608 with Delrin ring instead of small bearings",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "X1 shield 0",
+    "what": "One idler of 608 with Delrin ring instead of small bearings",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "X1 shield 1",
+    "what": "One idler of 608 with Delrin ring instead of small bearings",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "Shaft coupler",
+    "what": "Replace generic circular coupler",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Z lead screw",
+    "what": "8 inch threaded rod, 5/16-18, instead of the thinner 10 inch one in the first import",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "Shaft coupler",
+    "what": "Replace generic circular coupler",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "W lead screw",
+    "what": "8 inch threaded rod, 5/16-18, instead of the thinner 10 inch one in the first import",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "Hobbed shaft",
+    "what": "Separate rear thread from bearing journal",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Hobbed shaft",
+    "what": "Seat the front bolt head on the web",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bull gear",
+    "what": "Separate the toothed rim from the web",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Gear boss",
+    "what": "Model a raised hexagonal socket",
+    "evidence": "maker-photo"
+   }
+  ]
+ }
+}
