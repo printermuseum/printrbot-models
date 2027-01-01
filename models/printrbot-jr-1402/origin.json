@@ -1,0 +1,60 @@
+{
+  "kind": "recreation",
+  "title": "2013, second version, model 1402",
+  "maker": "Printrbot (Brook Drumm)",
+  "name": "Printrbot Jr",
+  "source": "http://www.youmagine.com/designs/2863",
+  "licence": "CC BY-SA 3.0 Unported",
+  "files": [
+    "Jr_1402.dxf",
+    "Jr_v2_1402_Parts_Diagram1.jpeg",
+    "Jr_v2_1402_Parts_Diagram2.jpeg",
+    "RevD.brd"
+  ],
+  "ours": "Assembly, fittings, motion, cable routes, display meshes, rendered previews and interactive guide.",
+  "notices": [
+    "Printrboard Rev D by Printrbot, CC BY-SA 3.0. See CREDITS.md."
+  ],
+  "check": {
+    "on": "49 laser panels compared by hole count, area and perimeter against the DXF at 1% tolerance",
+    "unchanged_parts": 49,
+    "model_sha256": "038b16f2c95be818ea2e4d5dc35008b98f2f827a4d47d397fd0fc71c73bdb06b",
+    "differences": [
+      {
+        "part": "J22",
+        "what": "Both offset pilots restored from the laser file",
+        "evidence": "Red circles and the two stop plates in step 13"
+      },
+      {
+        "part": "J40",
+        "what": "Shown as loose stock only",
+        "evidence": "No location established in the pressure arm photographs"
+      },
+      {
+        "part": "Bed belt",
+        "what": "Return through the slots behind the tensioner",
+        "evidence": "Step 65"
+      },
+      {
+        "part": "J20",
+        "what": "Two reconstructed flat halves and black tube",
+        "evidence": "Assembly views of the coupling and the hardware list"
+      },
+      {
+        "part": "Build plate",
+        "what": "Two rows of twelve open bores and a separate heater",
+        "evidence": "Bed assembly and product views"
+      },
+      {
+        "part": "Electronics",
+        "what": "Estimated component bodies and independent sockets",
+        "evidence": "Rev D board layout and populated board view"
+      },
+      {
+        "part": "Drives and harness",
+        "what": "Illustrative fasteners, sleeves, clamp positions and wire curves",
+        "evidence": "Assembly photographs and parts list"
+      }
+    ]
+  }
+}

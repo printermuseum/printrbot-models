@@ -13,6 +13,7 @@ Printrbot's 3D printers in their own CAD, in the browser: **https://printermuseu
 | Plus 1306 | [model](https://printermuseum.github.io/printrbot-models/models/printrbot-plus/) | [guide](https://printermuseum.github.io/printrbot-models/guides/printrbot-plus/) |  |
 | Go Large | [model](https://printermuseum.github.io/printrbot-models/models/printrbot-go-large/) |  | [three colours](https://printermuseum.github.io/printrbot-models/sims/printrbot-go-large-3-colours/) |
 | Printrbot Simple Maker's Kit | [model](https://printermuseum.github.io/printrbot-models/models/printrbot-simple-1405/) | [guide](https://printermuseum.github.io/printrbot-models/guides/printrbot-simple-1405/) |  |
+| Printrbot Jr | [model](https://printermuseum.github.io/printrbot-models/models/printrbot-jr-1402/) | [guide](https://printermuseum.github.io/printrbot-models/guides/printrbot-jr-1402/) |  |
 
 The history, the specifications and Printrbot's original files are in the [Printer Museum Archives](https://printermuseum.xyz/printrbot/). The pages load the museum's shared [viewer](https://github.com/printermuseum/viewer).
 
@@ -30,6 +31,7 @@ Each printer keeps the licence of Printrbot's design. Please credit Printrbot. T
 | `models/printrbot-plus` (also the build guide) | Printrbot's drawings of the [Plus 1306](http://www.youmagine.com/designs/printrbot-plus-1306), CC BY-SA 3.0, adapted under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Joints, wiring, fitted hardware and the guide are ours. Credits: `models/printrbot-plus/CREDITS.md` |
 | 3DBenchy | public domain, by Creative Tools and NTI Group |
 | `models/printrbot-simple-1405` (also the build guide) | Printrbot's design of the Simple Maker's Kit, 2014, by Brook Drumm, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); its drawing names [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Joints, wiring, fitted hardware and the guide are ours. Credits: `models/printrbot-simple-1405/CREDITS.md` |
+| `models/printrbot-jr-1402` (also the build guide) | Printrbot's drawings of the [Jr 1402](http://www.youmagine.com/designs/2863), by Brook Drumm, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Joints, wiring, fitted hardware and the guide are ours, under the same licence. Credits: `models/printrbot-jr-1402/CREDITS.md` |
 
 `origin.json` in each model's folder says how many of Printrbot's parts were measured to be unchanged, and what differs and why. Printrbot closed in 2018 and has no part in this project.
 
