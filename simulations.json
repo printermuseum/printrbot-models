@@ -24,7 +24,8 @@
 {"model": "printrbot-plus", "title": "Printrbot Plus 1306", "about": "Printrbot's big wooden printer of 2013, move X, Y and Z by hand", "covers": true},
 {"model": "printrbot-simple-1405", "title": "Printrbot Simple Maker's Kit", "about": "Printrbot's wooden kit of 2014, model 1405, move X, Y and Z by hand", "covers": true},
 {"model": "printrbot-jr-1402", "title": "Printrbot Jr", "about": "Printrbot's small folding printer of 2013, model 1402, move X, Y and Z by hand", "covers": true},
-{"model": "metal-plus", "title": "Printrbot Metal Plus", "about": "Printrbot's big metal printer of 2014, move X, Y and Z by hand", "covers": true}
+{"model": "metal-plus", "title": "Printrbot Metal Plus", "about": "Printrbot's big metal printer of 2014, move X, Y and Z by hand", "covers": true},
+{"model": "metal-plus-dual", "title": "Printrbot Metal Plus Dual", "about": "Printrbot's big metal printer with two heads, 2014, move X, Y and Z by hand", "covers": true}
 ],
 "guides": [
 {"build": "simple-metal", "title": "Build the Printrbot Simple Metal", "about": "Printrbot's metal printer of 2014 in 111 steps, each with its parts", "card": "Put a Printrbot Simple Metal together step by step: 111 steps in 3D, each with the parts you need."},
