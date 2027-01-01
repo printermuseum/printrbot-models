@@ -12,6 +12,7 @@ Printrbot's 3D printers in their own CAD, in the browser: **https://printermuseu
 | LC 1308 | [model](https://printermuseum.github.io/printrbot-models/models/printrbot-lc/) | [guide](https://printermuseum.github.io/printrbot-models/guides/printrbot-lc/) | [print](https://printermuseum.github.io/printrbot-models/sims/printrbot-lc-benchy/) |
 | Plus 1306 | [model](https://printermuseum.github.io/printrbot-models/models/printrbot-plus/) | [guide](https://printermuseum.github.io/printrbot-models/guides/printrbot-plus/) |  |
 | Go Large | [model](https://printermuseum.github.io/printrbot-models/models/printrbot-go-large/) |  | [three colours](https://printermuseum.github.io/printrbot-models/sims/printrbot-go-large-3-colours/) |
+| Printrbot Simple Maker's Kit | [model](https://printermuseum.github.io/printrbot-models/models/printrbot-simple-1405/) | [guide](https://printermuseum.github.io/printrbot-models/guides/printrbot-simple-1405/) |  |
 
 The history, the specifications and Printrbot's original files are in the [Printer Museum Archives](https://printermuseum.xyz/printrbot/). The pages load the museum's shared [viewer](https://github.com/printermuseum/viewer).
 
@@ -28,6 +29,7 @@ Each printer keeps the licence of Printrbot's design. Please credit Printrbot. T
 | `models/printrbot-simple` (also the build guide) | Printrbot's laser drawing of the [wooden Simple V23](https://web.archive.org/web/20130812220244/http://printrbot.com/wp-content/uploads/2013/08/Simple-Creative-Commons.dxf_.zip), [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/): **no commercial use**. Assembly, joints, wiring, fitted hardware and the guide are ours, under the same licence. Credits: `models/printrbot-simple/CREDITS.md` |
 | `models/printrbot-plus` (also the build guide) | Printrbot's drawings of the [Plus 1306](http://www.youmagine.com/designs/printrbot-plus-1306), CC BY-SA 3.0, adapted under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Joints, wiring, fitted hardware and the guide are ours. Credits: `models/printrbot-plus/CREDITS.md` |
 | 3DBenchy | public domain, by Creative Tools and NTI Group |
+| `models/printrbot-simple-1405` (also the build guide) | Printrbot's design of the Simple Maker's Kit, 2014, by Brook Drumm, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); its drawing names [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Joints, wiring, fitted hardware and the guide are ours. Credits: `models/printrbot-simple-1405/CREDITS.md` |
 
 `origin.json` in each model's folder says how many of Printrbot's parts were measured to be unchanged, and what differs and why. Printrbot closed in 2018 and has no part in this project.
 
