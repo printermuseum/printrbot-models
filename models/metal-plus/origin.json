@@ -1,0 +1,397 @@
+{
+ "kind": "recreation",
+ "title": "2014, model 1412, heated bed",
+ "name": "Printrbot Metal Plus",
+ "maker": "Printrbot",
+ "source": "PB_MP_v1.02.stp",
+ "licence": "CC BY-SA 3.0",
+ "files": [
+  "PB_MP_v1.02.stp",
+  "Printrboard.brd"
+ ],
+ "check": {
+  "on": "2027-01-01",
+  "model_sha256": "2ef89b4b4a6f3783f0999880c051c685a26f9a3fef8e716f799009ab373f4e8b",
+  "stock_import_sha256": "a0a36e07d478ae367e7e206e5164a173197f836a8979121c25741b45dd811282",
+  "source_sha256": "9e8b06802f428052a4636d738c3ae0c4a0fec2c78ec981672920871626f7da88",
+  "unchanged_parts": 103,
+  "method": "Same body name and all six installed bounds within 0.04 mm of the stock import. Full surface approval pending.",
+  "differences": [
+   {
+    "part": "1124090",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "1124090 (2)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "1124090 (3)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "1124090 (4)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "1124090 (5)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "1124090 (6)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "1124090 (7)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "1124090 (8)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "1124090 (9)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "16mm Bearing",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "20T GT2 Pulley",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "40mm Fan",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "40mm Fan (2)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "624 Bearing",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "624 Bearing (10)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "624 Bearing (11)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "624 Bearing (12)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "624 Bearing (13)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "624 Bearing (14)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "624 Bearing (15)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "624 Bearing (16)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "624 Bearing (2)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "624 Bearing (3)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "624 Bearing (4)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "624 Bearing (5)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "624 Bearing (6)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "624 Bearing (7)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "624 Bearing (8)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "624 Bearing (9)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "624 Pulley Half",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "91290A123",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "91290A124",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "91772A156",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "92005A322",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "93475A230",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "94100A110",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "9434K164",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "94639A340",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "94744A163",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "94855A201",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "95947A054",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "BSO-M3-22ZI",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Dual Extruder Board",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "ELECTRONICS BOARD",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "ENDSTOP",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "ENDSTOP (2)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "ENDSTOP (3)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "ENDSTOP (4)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "ENDSTOP (5)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "ENDSTOP (6)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "LWL12___BRSlide",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "MP Dual Wire Support",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "MP Printed Fan Shroud Dual ALU-UbisBase",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "MP Printed Fan Shroud Dual ALU-UbisBase (2)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "MP Printed Fan Shroud Dual ALU-UbisBase (3)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "MP Sensor Mount v1.00",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "MP X Cart Dual Alu v1.00",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Machined Extruder V3",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Machined Extruder V3 (2)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Machined Extruder V3 (3)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Machined Extruder V3 (4)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Machined Extruder V3 (5)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "S-M3-2ZI",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "S-M4-1ZI",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "SN04-N",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Synchronous Belt1",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "UBIS HOT END",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "UBIS HOT END (2)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "UBIS HOT END (3)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "UBIS HOT END (4)",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "X Belt Tensioner L",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Z Rod Coupler",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Z Sensor",
+    "what": "Alternate configuration, replacement or no matching installed bounds.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Harness",
+    "what": "Estimated paths and braided sleeves. Lead lengths unconfirmed.",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Z flange",
+    "what": "M3×10 in model, M4×8 in kit guide. Unresolved.",
+    "evidence": "maker-text"
+   }
+  ]
+ }
+}
