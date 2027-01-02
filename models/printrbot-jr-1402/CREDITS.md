@@ -20,12 +20,12 @@ The printer design, board adaptation, assembled model and both original
 model renders are shared under [Creative Commons Attribution-ShareAlike
 3.0 Unported](https://creativecommons.org/licenses/by-sa/3.0/). You may
 copy, adapt and use them commercially with attribution, a link to the
-licence, identification of changes and the same licence for adaptations.
+license, identification of changes and the same license for adaptations.
 This does not grant rights to third-party trademarks, photographs or manuals.
 
 The Printer Museum wrote the interactive guide and reconstructed the
 assembly sequence from *Printrbot Jr 1402 Assembly* and the model.
-The guide and its stock share the model’s CC BY-SA 3.0 Unported licence.
+The guide and its stock share the model’s CC BY-SA 3.0 Unported license.
 The original manual and its photographs remain with their rights holders.
 Printrbot closed in 2018 and did not participate in this reconstruction.
 The shared player and Three.js retain their own terms.

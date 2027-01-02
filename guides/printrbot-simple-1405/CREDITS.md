@@ -1,15 +1,15 @@
 # Printrbot Simple Maker's Kit
 2014, model 1405
 
-**Printrbot (Brook Drumm)** designed the Simple Maker's Edition. The 31 July 2014 sheet, Simple_1405_Creative_Commons.dxf, supplies the frame, bed supports, arm, carriage, fan ears, lettering and Printrbot mark. The kit includes the attribution notice and the [Creative Commons Attribution-ShareAlike 3.0 Unported licence](https://creativecommons.org/licenses/by-sa/3.0/). The drawing artwork also carries a [BY-SA 4.0 notice](https://creativecommons.org/licenses/by-sa/4.0/).
+**Printrbot (Brook Drumm)** designed the Simple Maker's Edition. The 31 July 2014 sheet, Simple_1405_Creative_Commons.dxf, supplies the frame, bed supports, arm, carriage, fan ears, lettering and Printrbot mark. The kit includes the attribution notice and the [Creative Commons Attribution-ShareAlike 3.0 Unported license](https://creativecommons.org/licenses/by-sa/3.0/). The drawing artwork also carries a [BY-SA 4.0 notice](https://creativecommons.org/licenses/by-sa/4.0/).
 
 **Printrbot** designed the [Printrboard Rev D](https://github.com/Printrbot/printrboard/tree/RevD), 2012, under CC BY-SA 3.0. Its layout supplies the board, copper, markings and logo. The populated reconstruction includes approximations of the Play friction locks, 10118194 USB and 114-00841-68 card socket from Printrbot’s Play assembly. Connector references identify shapes, without claiming that a particular supplier shipped them.
 
-Printrbot’s aluminium extruder and ceramic Ubis library assembly supply the feeder castings and hot end. The kit reconstruction adds the heater core, feed mechanism, plate, standard hardware, motors, bearings, pulleys, belts, probe, fan, wiring, surface colours and motion using the Simple Maker's Edition assembly guide and kit photographs as references. The square picture and preview card are original views of this reconstruction.
+Printrbot’s aluminum extruder and ceramic Ubis library assembly supply the feeder castings and hot end. The kit reconstruction adds the heater core, feed mechanism, plate, standard hardware, motors, bearings, pulleys, belts, probe, fan, wiring, surface colors and motion using the Simple Maker's Edition assembly guide and kit photographs as references. The square picture and preview card are original views of this reconstruction.
 
-Share and adapt with attribution, the licence link, a description of changes and the same or a compatible later ShareAlike licence. Preserve the original notices. Trademarks remain with their holders. No endorsement is implied.
+Share and adapt with attribution, the license link, a description of changes and the same or a compatible later ShareAlike license. Preserve the original notices. Trademarks remain with their holders. No endorsement is implied.
 
-The shared viewer includes Three.js under its MIT licence in view/lib/LICENSE-three.
+The shared viewer includes Three.js under its MIT license in view/lib/LICENSE-three.
 
 ## Assembly guide and revised display
 
