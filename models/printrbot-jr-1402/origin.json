@@ -18,7 +18,7 @@
   "check": {
     "on": "49 laser panels compared by hole count, area and perimeter against the DXF at 1% tolerance",
     "unchanged_parts": 49,
-    "model_sha256": "038b16f2c95be818ea2e4d5dc35008b98f2f827a4d47d397fd0fc71c73bdb06b",
+    "model_sha256": "22ea3009aa0a4f0ca838800fdd3f28ead7a6700eaab68ef8fc3ed2e51fa30e63",
     "differences": [
       {
         "part": "J22",
@@ -54,6 +54,11 @@
         "part": "Drives and harness",
         "what": "Illustrative fasteners, sleeves, clamp positions and wire curves",
         "evidence": "Assembly photographs and parts list"
+      },
+      {
+        "part": "X motor front flange",
+        "what": "Seated between the stator and pilot. Adjusted metal and plastic tones on the drive, feeder screws, fan and feet.",
+        "evidence": "Jr 1402 product view and motor assembly datums"
       }
     ]
   }
