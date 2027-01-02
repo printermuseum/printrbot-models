@@ -11,8 +11,8 @@
   "Extrudrboard.brd"
  ],
  "check": {
-  "on": "2027-01-01",
-  "model_sha256": "9f84271c5d22fefffcfd2ecb65a073ef5e38e199a3c3fa3896ea5909ef3af963",
+  "on": "2027-01-02",
+  "model_sha256": "e22441411310e44e7af31133a59f2e709a0515c76b8846c6c49ffb9e69501d73",
   "stock_import_sha256": "a0a36e07d478ae367e7e206e5164a173197f836a8979121c25741b45dd811282",
   "source_sha256": "9e8b06802f428052a4636d738c3ae0c4a0fec2c78ec981672920871626f7da88",
   "unchanged_parts": 111,
@@ -375,7 +375,7 @@
    },
    {
     "part": "Harness",
-    "what": "Estimated paths and braided sleeves. Lead lengths unconfirmed.",
+    "what": "Fitted both couplers to nine rigid carriage leads and separated the nine board tails below the tray. Estimated paths and braided sleeves. Lead lengths unconfirmed.",
     "evidence": "maker-photo"
    },
    {
